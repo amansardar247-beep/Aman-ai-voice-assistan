@@ -1,0 +1,6 @@
+{
+  "name": "AMAN AI",
+  "description": "AMAN AI — বাংলায় প্রশ্ন করুন এবং দ্রুত, নির্ভুল এআই উত্তর পান।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
